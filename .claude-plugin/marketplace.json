@@ -16,8 +16,8 @@
       "description": "Harden GitHub Actions workflows against supply-chain and injection attacks."
     },
     {
-      "name": "claude-code-tools",
-      "source": "./plugins/claude-code-tools",
+      "name": "harness-tools",
+      "source": "./plugins/harness-tools",
       "description": "Meta-tools for running Claude Code well: audit your permission allowlist, fix local toolchain gaps, analyze usage costs, and prune stale saved memories."
     },
     {
@@ -34,6 +34,16 @@
       "name": "pr-tools",
       "source": "./plugins/pr-tools",
       "description": "Open well-formed GitHub pull requests from Claude Code and attach screenshots and recordings to them."
+    },
+    {
+      "name": "incident-tools",
+      "source": "./plugins/incident-tools",
+      "description": "Evidence-grounded root cause analysis for incidents and post-mortems."
+    },
+    {
+      "name": "analysis-tools",
+      "source": "./plugins/analysis-tools",
+      "description": "Statistical rigour checks for conclusions drawn from noisy data."
     }
   ]
 }

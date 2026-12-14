@@ -1,0 +1,18 @@
+{
+  "name": "harness-tools",
+  "version": "0.4.0",
+  "description": "Meta-tools for running Claude Code well: audit your permission allowlist, fix local toolchain gaps, analyze usage costs, and prune stale saved memories.",
+  "author": {
+    "name": "Fin 2x"
+  },
+  "keywords": [
+    "claude-code",
+    "permissions",
+    "cost",
+    "telemetry",
+    "tooling",
+    "memory",
+    "context"
+  ],
+  "license": "MIT"
+}
